@@ -70,7 +70,7 @@ const encodePayload = data =>
     // leave out optionals and empty fields
     ...(data.fct.length > 0 && { fct: data.fct }),
     ...(data.nnc && { nnc: data.nnc }),
-    ...(data.nbf && { nbf: data.nbf }),
+    ...(data.nbf != null && { nbf: data.nbf }),
   })
 
 /**
